@@ -1,0 +1,65 @@
+[
+    {
+        "user_id": "admin-gw-001",
+        "username": "admin_gateway",
+        "password_hash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+        "role": "admin",
+        "full_name": "Gateway Admin",
+        "email": "admin@gateway.co.za",
+        "assigned_mall": "gateway"
+    },
+    {
+        "user_id": "admin-pav-001",
+        "username": "admin_pavilion",
+        "password_hash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+        "role": "admin",
+        "full_name": "Pavilion Admin",
+        "email": "admin@pavilion.co.za",
+        "assigned_mall": "pavilion"
+    },
+    {
+        "user_id": "admin-ll-001",
+        "username": "admin_lalucia",
+        "password_hash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+        "role": "admin",
+        "full_name": "La Lucia Admin",
+        "email": "admin@lalucia.co.za",
+        "assigned_mall": "la_lucia"
+    },
+    {
+        "user_id": "owner-001",
+        "username": "owner",
+        "password_hash": "553feacf899a72916b2b50e4c95f587a06d6d1b8b4e6b433beb5fea315d0acb0",
+        "role": "owner",
+        "full_name": "KZN Property Owner",
+        "email": "owner@kznmalls.co.za",
+        "assigned_mall": null
+    },
+    {
+        "user_id": "cust-001",
+        "username": "thabo",
+        "password_hash": "98311e8dce814ceb97cb59d9cc91d2ba0e4356d36f9a78f151a0824d3ce85e2c",
+        "role": "customer",
+        "full_name": "Thabo Nkosi",
+        "email": "thabo@email.co.za",
+        "assigned_mall": null
+    },
+    {
+        "user_id": "cust-002",
+        "username": "priya",
+        "password_hash": "8332a769ae64c601ef99f0e2dd51786667f1b3d0e5d125c4ce8841e16cce15c9",
+        "role": "customer",
+        "full_name": "Priya Pillay",
+        "email": "priya@email.co.za",
+        "assigned_mall": null
+    },
+    {
+        "user_id": "0ed72830",
+        "username": "hattas123",
+        "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "role": "customer",
+        "full_name": "Khaalid hattas",
+        "email": "khaalidhattas123@gmail.com",
+        "assigned_mall": null
+    }
+]

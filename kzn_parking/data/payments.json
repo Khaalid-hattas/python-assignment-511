@@ -1,0 +1,57 @@
+[
+    {
+        "payment_id": "PAY-D001",
+        "record_id": "rec-d001",
+        "username": "thabo",
+        "full_name": "Thabo Nkosi",
+        "mall_id": "gateway",
+        "mall_name": "Gateway Theatre of Shopping",
+        "plate_number": "NP123456",
+        "amount": 15.0,
+        "payment_time": "2025-06-10 12:35:00"
+    },
+    {
+        "payment_id": "PAY-D002",
+        "record_id": "rec-d002",
+        "username": "priya",
+        "full_name": "Priya Pillay",
+        "mall_id": "pavilion",
+        "mall_name": "Pavilion Shopping Centre",
+        "plate_number": "CA456GP",
+        "amount": 20.0,
+        "payment_time": "2025-06-11 14:35:00"
+    },
+    {
+        "payment_id": "PAY-D003",
+        "record_id": "rec-d003",
+        "username": "thabo",
+        "full_name": "Thabo Nkosi",
+        "mall_id": "la_lucia",
+        "mall_name": "La Lucia Mall",
+        "plate_number": "NP123456",
+        "amount": 60.0,
+        "payment_time": "2025-06-12 16:35:00"
+    },
+    {
+        "payment_id": "PAY-D004",
+        "record_id": "rec-d004",
+        "username": "priya",
+        "full_name": "Priya Pillay",
+        "mall_id": "gateway",
+        "mall_name": "Gateway Theatre of Shopping",
+        "plate_number": "CA456GP",
+        "amount": 15.0,
+        "payment_time": "2025-06-13 11:05:00"
+    },
+    {
+        "payment_id": "PAY-D005",
+        "record_id": "rec-d005",
+        "username": "thabo",
+        "full_name": "Thabo Nkosi",
+        "mall_id": "pavilion",
+        "mall_name": "Pavilion Shopping Centre",
+        "plate_number": "NP123456",
+        "amount": 40.0,
+        "payment_time": "2025-06-14 17:20:00"
+    }
+]
